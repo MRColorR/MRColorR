@@ -2,19 +2,17 @@
 
 **DevSecOps Engineer | Cloud & Kubernetes | AI infrastructure & MLOps**
 
-Registered Information Engineer in Italy, Section A, having passed the State Examination. I currently work as a DevSecOps Engineer in an R&D team and have worked fully remotely since April 2023. I develop and operate AI platforms for legaltech and the public sector and contribute to healthcare AI research, combining cloud and Kubernetes infrastructure, security, backend development and MLOps. My work also includes architecture studies, project documentation and training colleagues. I identify friction and improve solutions to make everyday work simpler and help teams work independently. I share findings through publications, open source contributions and university presentations.
+I design GitOps delivery pipelines and operate Kubernetes infrastructure for AI applications in R&D. I have worked fully remotely since April 2023 and am registered as an Information Engineer in Italy, Section A.
 
-I enjoy research and experimentation with the aim of creating technology that helps people. My interests include AI, DevSecOps, Cloud, MLOps, cybersecurity and networking.
-
-MSc in Computer and Robotics Engineering, Data Science curriculum, from the University of Perugia.
-
-[Website and full profile](https://mrcolorr.github.io/) | [LinkedIn](https://www.linkedin.com/in/mattia-rengo/) | [CV in English](https://mrcolorr.github.io/cv/mattia-rengo-europass-en.pdf) | [CV in Italian](https://mrcolorr.github.io/cv/mattia-rengo-europass-it.pdf)
+[Portfolio in English](https://mrcolorr.github.io/) | [Sito in italiano](https://mrcolorr.github.io/it/) | [LinkedIn](https://www.linkedin.com/in/mattia-rengo/) | [English CV](https://mrcolorr.github.io/cv/mattia-rengo-europass-en.pdf) | [CV in italiano](https://mrcolorr.github.io/cv/mattia-rengo-europass-it.pdf)
 
 ## Selected public work
 
 - **Research:** First author of a [RAG evaluation technical report](https://arxiv.org/abs/2504.07803) and coauthor of a [Kubernetes cloud bursting paper in IEEE OJCOMS](https://doi.org/10.1109/OJCOMS.2024.3367461).
-- **Open source contributions:** Merged contributions to [Coder](https://github.com/coder/coder/pull/16032), [KubeAI](https://github.com/kubeai-project/kubeai/pull/362) and [CheshireCat](https://github.com/cheshire-cat-ai/core/pull/857) on Helm, networking and containers.
-- **Personal projects:** Docker automation and self-updating Compose stacks, including [money4band](https://github.com/MRColorR/money4band) and [vnc-browser](https://github.com/MRColorR/vnc-browser).
+- **Open source contributions:** Six merged pull requests covering [Helm in Coder](https://github.com/coder/coder/pull/16032), [Kubernetes services in KubeAI](https://github.com/kubeai-project/kubeai/pull/362) and [container tooling in CheshireCat](https://mrcolorr.github.io/#public-work).
+- **Personal projects:** [vnc-browser](https://github.com/MRColorR/vnc-browser) packages a browser in a Docker image. [money4band](https://github.com/MRColorR/money4band) automates a cross-platform, self-updating Docker Compose stack.
+
+I develop and operate AI platforms for legaltech and the public sector and contribute to healthcare AI research. I write technical documentation and help teams run releases independently. MSc in Computer and Robotics Engineering, Data Science curriculum, from the University of Perugia.
 
 I share tools, guides and experiments as MrColorRain. If you find my work useful, you can [support it on Ko-fi](https://ko-fi.com/mrcolorrain) with a one-time tip or monthly membership. Meet the people behind that support in my [supporter credits](SUPPORTERS.md).
 
