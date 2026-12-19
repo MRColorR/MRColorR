@@ -10,7 +10,7 @@ I design GitOps delivery pipelines and operate Kubernetes infrastructure for AI 
 
 - **Research:** First author of a [RAG evaluation technical report](https://arxiv.org/abs/2504.07803) and coauthor of a [Kubernetes cloud bursting paper in IEEE OJCOMS](https://doi.org/10.1109/OJCOMS.2024.3367461).
 - **Open source contributions:** Six merged pull requests covering [Helm in Coder](https://github.com/coder/coder/pull/16032), [Kubernetes services in KubeAI](https://github.com/kubeai-project/kubeai/pull/362) and [container tooling in CheshireCat](https://mrcolorr.github.io/#public-work).
-- **Personal projects:** [vnc-browser](https://github.com/MRColorR/vnc-browser) packages a browser in a Docker image. [money4band](https://github.com/MRColorR/money4band) automates a cross-platform, self-updating Docker Compose stack.
+- **Personal projects:** [vnc-browser](https://github.com/MRColorR/vnc-browser) packages a browser desktop for VNC and noVNC on AMD64 and ARM64. It passed [100,000 Docker Hub pulls](https://hub.docker.com/r/mrcolorrain/vnc-browser) as of 19 December 2026. [money4band](https://github.com/MRColorR/money4band) automates a cross-platform, self-updating Docker Compose stack.
 
 I develop and operate AI platforms for legaltech and the public sector and contribute to healthcare AI research. I write technical documentation and help teams run releases independently. MSc in Computer and Robotics Engineering, Data Science curriculum, from the University of Perugia.
 
